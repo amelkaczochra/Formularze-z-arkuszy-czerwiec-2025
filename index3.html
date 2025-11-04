@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<title>Rezerwacja stolika</title>
+ <style> body {
+                background-color: rgb(226, 224, 96);
+                color: white;
+                font-family: Arial, sans-serif
+            }
+            </style>
+</head>
+<body>
+
+<h2>Rezerwacja stolika</h2>
+
+<form>
+  <label>Nazwa restauracji:</label><br>
+  <input type="text" name="restauracja"><br><br>
+
+  <label>Ile osób dorosłych?</label><br>
+  <input type="number" name="dorosli" min="0"><br><br>
+
+  <label>Ile dzieci?</label><br>
+  <input type="number" name="dzieci" min="0"><br><br>
+
+  <label>Data rezerwacji:</label><br>
+  <input type="date" name="data"><br><br>
+
+  <label>Godzina:</label><br>
+  <input type="time" name="godzina"><br><br>
+
+  <input type="button" value="Sprawdź dostępność">
+</form>
+
+<p>Informacja o dostępności stolika</p>
+
+</body>
+</html>

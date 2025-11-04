@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Wypożyczalnia samochodów</title>
+    <style> body {
+                background-color: rgb(71, 20, 48);
+                color: white;
+                font-family: Arial, sans-serif
+            }
+            </style>
+</head>
+<body>
+
+<h2>Dla klientów</h2>
+<form>
+    <label>Na ile dni chcesz wynająć samochód?</label>
+    <input type="text" name="dni">
+    <input type="submit" value="Szukaj samochodów">
+</form>
+
+<br><br>
+
+<h2>Dla właścicieli pojazdów</h2>
+<form>
+    <label>Miasto:</label>
+    <select name="miasto">
+        <option>Warszawa</option>
+        <option>Kraków</option>
+        <option>Gdańsk</option>
+    </select>
+    <br>
+    <input type="radio" name="typ" value="osobowy" checked> Samochód osobowy<br>
+    <input type="radio" name="typ" value="dostawczy"> Samochód dostawczy<br><br>
+    <input type="submit" value="Dodaj ofertę">
+</form>
+
+</body>
+</html>
+
+
